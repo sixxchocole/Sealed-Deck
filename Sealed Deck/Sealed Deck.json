@@ -1,0 +1,13 @@
+{
+  "id": "SealedDeck",
+  "name": "Sealed Deck",
+  "display_name": "Sealed Deck",
+  "author": [
+    "Dan"
+  ],
+  "description": "The Sealed Deck is a new Deck aimed at the seals mechanic. Every card in the deck has a seal, at the cost of reduced hand size, hands and discards. No two cards of the same rank will begin with the same seal, thus there are 13 of each seal in the entire deck.",
+  "prefix": "sealed",
+  "main_file": "main.lua",
+  "priority": 0,
+  "version": "0.1.0"
+}
